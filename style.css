@@ -142,3 +142,8 @@ h1{margin:0;font-family:var(--sketch);font-weight:400;font-size:clamp(48px,7.8vw
   .dialog h2{padding-right:0}
 }
 @media (prefers-reduced-motion:reduce){.modal,.dialog{animation:none}}
+
+/* ===== Videos ===== */
+.videos{display:grid;gap:var(--u);margin-top:var(--u)}
+.video{position:relative;width:min(100%,600px);aspect-ratio:16/9;background:#000}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
