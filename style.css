@@ -30,7 +30,7 @@ body{
 }
 
 /* ===== Navigation ===== */
-.top{position:absolute;top:var(--u);left:0;right:0;padding-inline:var(--gut)}
+.top{position:fixed;top:0;left:0;right:0;z-index:40;padding:var(--u) var(--gut) 0;background:rgba(17,68,172,.92);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 .top nav{display:flex;justify-content:flex-end;gap:calc(var(--u)*3);padding-right:var(--u)}
 .top a{color:var(--ink);text-decoration:none;font-size:clamp(15px,1.65vw,23.5px);line-height:var(--u)}
 .top a:hover,.top a:focus-visible{text-decoration:underline;text-underline-offset:4px;outline:none}
@@ -48,12 +48,13 @@ body{
 }
 .hi{margin:0;font-family:var(--outline);font-weight:400;font-size:clamp(34px,5vw,66px);line-height:calc(var(--u)*3)}
 h1{margin:0;font-family:var(--sketch);font-weight:400;font-size:clamp(48px,7.8vw,108px);line-height:calc(var(--u)*5)}
-.bio{margin:calc(var(--u)*2) 0 0;font-weight:700;font-size:clamp(15px,1.65vw,24px);line-height:var(--u)}
-.contact{list-style:none;margin:calc(var(--u)*2) 0 0;padding:0;font-size:clamp(14px,1.24vw,17.8px);line-height:var(--u)}
+.bio{margin:calc(var(--u)*2) 0 0;font-weight:700;font-size:clamp(15px,1.65vw,24px);line-height:var(--u);max-width:27em;text-wrap:pretty}
+.contact{list-style:none;margin:calc(var(--u)*2) 0 0;padding:0;font-size:clamp(14px,1.24vw,17.8px);line-height:var(--u);scroll-margin-top:calc(var(--u)*3)}
 .contact li{display:flex;align-items:center;gap:6px}
 .contact a{color:var(--ink);text-decoration:none}
 .contact a:hover,.contact a:focus-visible{text-decoration:underline;outline:none}
 .contact svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
 
 /* photo with crop marks on grid lines */
 .photo{position:relative;margin:calc(var(--u)*3) var(--mk) 0;width:var(--pw)}
@@ -99,7 +100,7 @@ h1{margin:0;font-family:var(--sketch);font-weight:400;font-size:clamp(48px,7.8vw
 .chip{position:absolute;right:-2.2vw;bottom:-5.3vw;width:48.4vw;max-width:none;height:auto;pointer-events:none}
 
 /* ===== Responsive ===== */
-@media (max-width:1100px){.bio br{display:none}}
+
 @media (max-width:1000px){.chip{opacity:.2;width:90vw;right:-20vw;bottom:-10vw}}
 @media (max-width:860px){
   :root{--pw:264px;--ph:384px;--mk:24px}
